@@ -1,0 +1,13 @@
+{
+  "env": { "cpu": "12th Gen Intel(R) Core(TM) i7-12700", "cores": 20, "node": "v24.22.1", "os": "Linux x64", "date": "2026-12-19T16:22:17.622Z" },
+  "sizes": { "proofBytes": 256, "tokenBytes": 31, "publicInputs": 18 },
+  "rows": [
+    { "step": "Witness generation", "mean_ms": 175, "sd_ms": 1.85, "runs": 100 },
+    { "step": "Proving", "mean_ms": 530.9, "sd_ms": 11.3, "runs": 100 },
+    { "step": "Proof generation (both)", "mean_ms": 725.9, "sd_ms": 10.5, "runs": 100 },
+    { "step": "Note derivation", "mean_ms": 0.7781, "sd_ms": 0.398, "runs": 100 },
+    { "step": "Hash chain, L = 288", "mean_ms": 0.2274, "sd_ms": 0.0832, "runs": 100 },
+    { "step": "Token check", "mean_ms": 0.001019, "sd_ms": 0.000217, "runs": 100 },
+    { "step": "Authorize in total", "mean_ms": 725.7, "sd_ms": 11, "runs": 100 }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "bandguard-zkp",
+  "version": "0.1.0",
+  "description": "Band-Guard: the relation R as a circom circuit and the off-chain benchmarks",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "test": "node scripts/test.js",
+    "bench": "node scripts/bench.js",
+    "onchain": "node scripts/onchain.js",
+    "besu": "node scripts/besu.js"
+  },
+  "dependencies": {
+    "@ethereumjs/evm": "^10.2.0",
+    "@ethereumjs/util": "^10.2.0",
+    "@noble/curves": "2.5.1",
+    "circom2": "0.2.23",
+    "circomlib": "2.0.5",
+    "circomlibjs": "0.2.0",
+    "ethers": "^6.18.0",
+    "snarkjs": "0.8.1",
+    "solc": "^0.8.28"
+  }
+}

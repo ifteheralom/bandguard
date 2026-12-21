@@ -1,0 +1,15 @@
+{
+  "network": { "client": "besu/v25.7.0/linux-x86_64/openjdk-java-21", "chainId": 1337, "validators": 4, "blockPeriodSeconds": 2 },
+  "solc": "0.8.28+commit.7893614a.Emscripten.clang",
+  "gas": "transaction gas from the receipt",
+  "deployment": { "verifier": 908347, "poseidon": 2157126, "escrowSteps": 1716999 },
+  "latency": { "transactions": 15, "meanMs": 1873, "minMs": 405, "maxMs": 2190 },
+  "rows": [
+    { "step": "Proof verification", "gas": 335476, "ms": 405, "note": "Groth16, 18 public inputs" },
+    { "step": "Tree insertion", "gas": 840941, "ms": 1979, "note": "depth 20, 21 Poseidon hashes; mean of 8" },
+    { "step": "Token check, delta = 1", "gas": 50407, "ms": 2187, "note": "1 SHA-256" },
+    { "step": "Token check, delta = 288", "gas": 222377, "ms": 1879, "note": "288 SHA-256" },
+    { "step": "Refund", "gas": 90927, "ms": 2186, "note": "Baby Jubjub, amount 1880" },
+    { "step": "Refund, largest amount", "gas": 190648, "ms": 1871, "note": "all 64 bits set" }
+  ]
+}
